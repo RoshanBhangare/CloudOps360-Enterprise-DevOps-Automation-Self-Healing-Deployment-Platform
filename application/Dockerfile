@@ -40,7 +40,7 @@ COPY --from=builder /app/target/*.jar app.jar
 USER 10001
 
 # Expose Spring Boot port
-EXPOSE 8081
+EXPOSE 8082
 
 # Start application
 ENTRYPOINT ["java", "-jar", "app.jar"]
